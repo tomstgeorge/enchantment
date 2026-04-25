@@ -4,11 +4,11 @@ namespace Goldfinch\Enchantment\Extensions;
 
 use SilverStripe\Forms\FieldList;
 use SilverStripe\Core\Environment;
-use SilverStripe\ORM\DataExtension;
+use SilverStripe\Core\Extension;
 use SilverStripe\Forms\CheckboxField;
 use SilverStripe\ORM\ValidationResult;
 
-class SiteConfigExtension extends DataExtension
+class SiteConfigExtension extends Extension
 {
     private static $defaults = [
         'ThemeEnchantment' => 1,
